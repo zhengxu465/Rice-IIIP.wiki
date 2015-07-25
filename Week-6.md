@@ -1,3 +1,11 @@
 用`type()`检查object的类型，以判断是不是想用的class
 
 > remember that if you try to call a method and get an AttributeError you should check the type of the object (using type()) to make sure it is the type of object you think it is. Unfortunately, Python cannot read your mind and convert objects from one type to the type you want them to have.
+
+
+codeclinicinteractivepython@online.rice.edu
+
+先把每一个class做出来，然后用temple测试
+
+> There are no hard and fast rules about what should and should not be implemented as a class. You need to think about how you are going to use (and reuse) the code that you are writing. When designing a class, you need to think about both the data and the behaviors (methods) the class will have.
+
