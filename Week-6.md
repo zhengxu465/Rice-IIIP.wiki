@@ -19,3 +19,4 @@ codeclinicinteractivepython@online.rice.edu
         canvas.draw_image(card_image, card_pos, CARD_SIZE, loc, CARD_SIZE)
 
 
+list的长度`len(list)`
