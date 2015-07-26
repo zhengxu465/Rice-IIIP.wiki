@@ -9,3 +9,6 @@ codeclinicinteractivepython@online.rice.edu
 
 > There are no hard and fast rules about what should and should not be implemented as a class. You need to think about how you are going to use (and reuse) the code that you are writing. When designing a class, you need to think about both the data and the behaviors (methods) the class will have.
 
+
+如要用dropbox的地址，需要在地址后面加上`?dl=1` 
+
