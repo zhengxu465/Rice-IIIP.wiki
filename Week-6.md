@@ -12,3 +12,10 @@ codeclinicinteractivepython@online.rice.edu
 
 如要用dropbox的地址，需要在地址后面加上`?dl=1` 
 
+    def draw(self, canvas, loc):
+        i = RANKS.index(self.rank)
+        j = SUITS.index(self.suit)
+        card_pos = [CARD_CENTER[0] + i * CARD_SIZE[0],CARD_CENTER[1] + j * CARD_SIZE[1]]
+        canvas.draw_image(card_image, card_pos, CARD_SIZE, loc, CARD_SIZE)
+
+
