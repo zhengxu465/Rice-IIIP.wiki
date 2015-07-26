@@ -3,7 +3,9 @@
 ###Question 7
 
 `n = 1000`
+
 `results = []`
+
 `count = n-2`
 
 `numbers = []`
