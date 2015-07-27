@@ -9,3 +9,4 @@ A可以当做1或是11，K Q J都被当做10，其他牌如他们的数字。
 [hand class check!](http://www.codeskulptor.org/#user40_3cod0dP7yq_0.py)
 
 [project进行中](http://www.codeskulptor.org/#user40_7CQvR6l6cI_0.py)
+[project进行中2](http://www.codeskulptor.org/#user40_7CQvR6l6cI_1.py)
